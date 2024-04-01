@@ -1,19 +1,22 @@
 {% extends 'master.html' %}
 
 {% block content %}
+
 <section>
+    
+   
+        
         <div class="row">
-            <div class="col-lg-3 left-side bg-primary pt-5">
+            {% include 'nav.html' %}
+            <div class="col-lg-9 main-content pt-2">
                 <div class="container">
-                    <h1 class="text-white">MY RESUME</h1>
-                </div>
-            </div>
-            <div class="col-lg-9 main-content bg-secondary pt-5">
-                <div class="container">
-                    <h1 class="text-white">CHECK MY RESUME</h1>
+                    <h1>CHECK MY RESUME</h1>
+                    <hr>
+                    <p><strong> {{info.Summary}}</strong> </p>
                 </div>
             </div>
         </div>
+ 
 </section>
     
 {% endblock content %}
